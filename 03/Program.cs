@@ -8,8 +8,13 @@ namespace _03
 {
     internal class Program
     {
-        static void Main(string[] args)
+        static void Mensaje(string mensaje )
         {
+
+        }
+        static void Main()
+        {
+            Console.WriteLine("Mostrar un mensaje en pantalla utilizando una función MostrarMensaje() que imprima “Programación en C#");
         }
     }
 }
