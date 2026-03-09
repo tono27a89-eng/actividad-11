@@ -8,15 +8,17 @@ namespace _05
 {
     internal class Program
     {
-        static  Menu(int opcion);
+        static void Menu()
         {
-        
+            Console.WriteLine("menu");
+            
         }
+       
         static void Main()
         {
             Console.WriteLine("Mostrar un menú simple utilizando una función MostrarMenu() con tres opciones.");
-            int opcion;
-            Menu(opcion);
+            Menu();
+            Console.WriteLine("");
         }
     }
 }
