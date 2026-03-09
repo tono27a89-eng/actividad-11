@@ -11,6 +11,7 @@ namespace _20
         static void Contar(string texto)
         {
            int num= texto.Length;
+            Console.WriteLine("los caracteres son: "+num);
 
         }
         static void Main(string[] args)
