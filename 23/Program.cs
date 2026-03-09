@@ -13,11 +13,14 @@ namespace _23
         {
             Console.WriteLine("ingrese la cantidad de numeros que desea sumar: ");
             int.TryParse(Console.ReadLine(), out int num);
+            int suma = 0;
             for (int i = 0; i < num; i++)
             {
-
+                Console.WriteLine($"ingrese el numero No.{i+1} es: ");
+                int.TryParse(Console.ReadLine(),out int num1);
+                suma += num1;
             }
-
+            return suma;
         }
         
         static void Main(string[] args)
