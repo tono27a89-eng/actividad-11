@@ -10,11 +10,12 @@ namespace _03
     {
         static void Mensaje(string mensaje )
         {
-
+            Console.WriteLine("Programación en C#");
         }
         static void Main()
         {
             Console.WriteLine("Mostrar un mensaje en pantalla utilizando una función MostrarMensaje() que imprima “Programación en C#");
+                  
         }
     }
 }
