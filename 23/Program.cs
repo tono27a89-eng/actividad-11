@@ -26,8 +26,8 @@ namespace _23
         static void Main(string[] args)
         {
             Console.WriteLine("Calcular la suma de los números del 1 hasta N utilizando una función SumarDel1AlN(int n).");
-            int suma = Suma(); 
-            
+            int suma = Suma();
+            Console.WriteLine("la suma es: "+suma);
 
         }
     }
