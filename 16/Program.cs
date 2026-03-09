@@ -17,7 +17,7 @@ namespace _16
             Console.WriteLine("ingrese un numero: ");
             int.TryParse(Console.ReadLine(), out int num);
             bool posi= Positivo(num);
-            Console.WriteLine("es"+posi);
+            Console.WriteLine("es "+posi);
             if (posi)
             {
                 Console.WriteLine("verdadero");
