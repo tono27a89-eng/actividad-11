@@ -12,13 +12,13 @@ namespace _24
             
         {
             int far;
-            int mult=1;
-            int suma = 0;
+            int mult=0;
+            
             for (int i = num; i >=0 ; i--)
             {
-                far = i;
-                mult *= far * i;
-                
+                far = num * i;
+                mult += far;
+
             }
             return mult;
         }
@@ -28,8 +28,15 @@ namespace _24
             Console.WriteLine("Calcular el factorial de un número utilizando una función Factorial(int n).");
             Console.WriteLine("ingrese numero a encontrar: ");
             int.TryParse(Console.ReadLine(), out int num);
-            int factorial  = Factorial(num);
-            Console.WriteLine("el factorial es: "+factorial);
+            if (num > 0)
+            {
+                int factorial = Factorial(num);
+                Console.WriteLine("el factorial es: " + factorial);
+            }
+            else
+            {
+                Console.WriteLine("ingrese numero positivo");
+            }
 
 
         }
