@@ -11,12 +11,16 @@ namespace _24
     {static int Factorial(int num)
             
         {
-            int far = 0;
+            int far;
+            int mult=1;
+            int suma = 0;
             for (int i = num; i >=0 ; i--)
             {
+                far = i;
+                mult *= far * i;
                 
             }
-            return far;
+            return mult;
         }
        
         static void Main(string[] args)
@@ -25,6 +29,7 @@ namespace _24
             Console.WriteLine("ingrese numero a encontrar: ");
             int.TryParse(Console.ReadLine(), out int num);
             int factorial  = Factorial(num);
+            Console.WriteLine("el factorial es: "+factorial);
 
 
         }
