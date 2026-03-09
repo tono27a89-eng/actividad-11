@@ -10,13 +10,14 @@ namespace _21
     {static void Vocales(string texto)
         {
             string vocales = "a,e,i,o,u";
+            int contador=0;
             foreach (char i in texto)
             {
-                if (rute)
+                if (vocales.Contains(i))
                 {
-
+                    contador++;
                 }
-                vocales.Contains(i);
+                
             }
         }
         static void Main(string[] args)
