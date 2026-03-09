@@ -7,7 +7,22 @@ using System.Threading.Tasks;
 namespace _18
 {
     internal class Program
-    {static
+    {
+        static int Menor(int num,int num1, int num2)
+        {
+            if (num < num1 && num < num2)
+            {  
+                return num; 
+            }
+            else if (num1 < num && num1 < num2)
+            {
+                return num2;
+            }
+            else 
+            {
+                return num2; 
+            }
+        }
         static void Main(string[] args)
         {
             Console.WriteLine("Determinar el menor de tres números utilizando una función MenorDeTres(int a, int b, int c) que retorne el valor menor.");
