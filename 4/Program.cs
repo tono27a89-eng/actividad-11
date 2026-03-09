@@ -8,10 +8,15 @@ namespace _4
 {
     internal class Program
     {
-        static void Main(string[] args)
+        static void Linea(string valor)
+        {
+            Console.WriteLine(valor);
+        }
+        static void Main()
         {
             Console.WriteLine("Imprimir una línea separadora utilizando una función Linea() que muestre “----------------”." +
                 "");
+            Linea("----------");
         }
     }
 }
