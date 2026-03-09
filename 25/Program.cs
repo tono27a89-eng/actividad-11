@@ -10,14 +10,22 @@ namespace _25
     {
         static bool Primo(int num)
         {
-            if (num>1)
+            if (num < 1)
             {
                 Console.WriteLine("ingrese un valor mayor que 1");
                 return false;
             }
-            else if(num % 2==0|| num%3==0||num % 5 ==0||num % 7 == 0)
+            else if (num % 2 == 0 || num % 3 == 0 || num % 5 == 0 || num % 7 == 0)
             {
-                return true ;
+                return true;
+            }
+            else if (num % num == 0 && num % 1 == 0&&num %2!=00&& num % 3 !=0&& num%5!=0&& num%7 != 0 )
+            {
+                return true;
+            }
+            else
+            {
+                return false;
             }
             
         }
