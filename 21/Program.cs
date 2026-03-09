@@ -19,6 +19,7 @@ namespace _21
                 }
                 
             }
+            Console.WriteLine("cantidad de vocales es: "+contador);
         }
         static void Main(string[] args)
         {
