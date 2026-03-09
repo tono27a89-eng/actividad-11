@@ -16,7 +16,7 @@ namespace _4
         {
             Console.WriteLine("Imprimir una línea separadora utilizando una función Linea() que muestre “----------------”." +
                 "");
-            Linea("----------");
+            Linea("  ----------  ");
         }
     }
 }
