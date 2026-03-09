@@ -11,16 +11,13 @@ namespace _24
     {static int Factorial(int num)
             
         {
-            int far;
-            int mult=0;
-            
-            for (int i = num; i >=0 ; i--)
+            int far=1;
+                     
+            for (int i = 1; i <=num ; ++i)
             {
-                far = num * i;
-                mult += far;
-
+                far *= i;
             }
-            return mult;
+            return far;
         }
        
         static void Main(string[] args)
