@@ -17,7 +17,7 @@ namespace _15
             Console.WriteLine("ingrese Numero: ");
             int.TryParse(Console.ReadLine(), out int num);
             bool espar = Espar(num);
-            Console.WriteLine(espar);
+            Console.WriteLine("es: "+espar);
         }
     }
 }
