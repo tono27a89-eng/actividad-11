@@ -7,11 +7,24 @@ using System.Threading.Tasks;
 namespace _21
 {
     internal class Program
-    {
+    {static void Vocales(string texto)
+        {
+            string vocales = "a,e,i,o,u";
+            foreach (char i in texto)
+            {
+                if (rute)
+                {
+
+                }
+                vocales.Contains(i);
+            }
+        }
         static void Main(string[] args)
         {
             Console.WriteLine("Contar la cantidad de vocales dentro de un texto utilizando una función ContarVocales(string texto).");
-
+            Console.WriteLine("ingrese texto");
+            string texto = Console.ReadLine();
+            Vocales(texto);
         }
     }
 }
