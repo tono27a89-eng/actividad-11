@@ -7,7 +7,7 @@ using System.Threading.Tasks;
 namespace _14
 {
     internal class Program
-    {static int Divi(int num, int num1)
+    {static double Divi(double num, double num1)
         {
             return num / num1;
         }
@@ -15,9 +15,9 @@ namespace _14
         {
             Console.WriteLine("Dividir dos números utilizando una función Dividir(double a, double b) que retorne el resultado.");
             Console.WriteLine("ingrese primer valor: ");
-            int.TryParse(Console.ReadLine(), out int num);
+            double.TryParse(Console.ReadLine(), out double num);
             Console.WriteLine("ingrese divisor: ");
-            int.TryParse(Console.ReadLine(), out int num1);
+            double.TryParse(Console.ReadLine(), out Double num1);
             double resul= Divi(num, num1);
             Console.WriteLine("el resultado es: "+resul);
         }
